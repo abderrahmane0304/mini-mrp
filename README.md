@@ -71,7 +71,7 @@ Les deux tests du logiciel bureau sont automatiquement ignorés (« skipped ») 
 - **F8 — Restitution & Exports** : inspection interactive par article et téléchargement CSV / Excel multi-feuilles.
 - **Modules B1 à B6** : traçabilité amont (*pegging*), simulateur paramétrique comparatif, coûts de passation/possession et quantité économique de Wilson, graphiques stock/Gantt/arborescence, édition interactive contrôlée et charge hebdomadaire des postes OF.
 
-## Déclaration d'utilisation de l'IA (section 7 du cahier des charges)
+## Déclaration d'utilisation de l'IA 
 
 - **Outils utilisés** :
   - Antigravity / Gemini : structuration modulaire, implémentation initiale de l'interface Streamlit et des tests automatisés.
