@@ -1,0 +1,13 @@
+code;designation;type;delai_semaines;stock_initial;stock_securite;regle_lot;param_lot;cout_unitaire;cout_commande;allocation_max_semaine
+VU;Vélo urbain électrique;PF;1;0;0;LFL;0;9500;0;0
+VC;Vélo cargo électrique;PF;1;0;0;LFL;0;16000;0;0
+CAD-U;Cadre urbain soudé;FAB;2;150;50;POQ;2;850;1200;0
+CAD-C;Cadre cargo soudé;FAB;2;60;20;LFL;0;1400;1200;0
+ROUE;Roue assemblée;FAB;1;500;100;MULT;50;420;600;0
+MOT;Moteur moyeu 250 W;ACHAT;4;300;50;LFL;0;2100;900;400
+BAT;Batterie 500 Wh;ACHAT;3;400;60;POQ;2;2600;900;0
+TUBE;Tube aluminium 6061;ACHAT;2;4000;200;MULT;500;95;700;0
+JANTE;Jante 27,5 pouces;ACHAT;2;400;0;MIN;1000;110;800;0
+RAYON;Rayon inox;ACHAT;1;12000;2000;MULT;5000;2;400;0
+PNEU;Pneu 27,5 pouces;ACHAT;2;500;100;LFL;0;140;500;0
+KIT-V;Kit visserie et fixations;ACHAT;1;900;100;POQ;4;35;300;0

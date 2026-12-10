@@ -1,0 +1,5 @@
+code;designation;type;delai_semaines;stock_initial;stock_securite;regle_lot;param_lot;cout_unitaire;cout_commande;allocation_max_semaine
+P;Produit fini P;PF;1;0;0;LFL;0;0;0;0
+A;Sous-ensemble A;FAB;1;50;0;LFL;0;0;0;0
+B;Composant B;ACHAT;2;120;20;MULT;100;0;0;0
+C;Composant C;ACHAT;1;400;0;MIN;500;0;0;0
